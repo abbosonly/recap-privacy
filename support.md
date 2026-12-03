@@ -19,8 +19,8 @@ To build your recap, the app looks at the date and location of each photo you to
 
 ### I only gave access to some photos. Can I change that?
 Yes. Open your phone's **Settings**:
-- **iPhone:** Settings → Privacy & Security → Photos → Camera Roll Recap → **Full Access**.
-- **Android:** Settings → Apps → Camera Roll Recap → Permissions → Photos and videos → **Allow all**.
+- **iPhone:** Settings → Privacy & Security → Photos → Recap → **Full Access**.
+- **Android:** Settings → Apps → Recap → Permissions → Photos and videos → **Allow all**.
 
 Then, in the app, go to **Settings → Scan my photos again**.
 
